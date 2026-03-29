@@ -1,0 +1,10 @@
+### Get all person
+GET http://localhost:8080/person
+
+### Create person
+POST http://localhost:8080/person
+Content-Type: application/json
+
+{
+  "name": "Tina"
+}
